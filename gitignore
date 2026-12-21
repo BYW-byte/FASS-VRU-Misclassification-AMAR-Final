@@ -1,0 +1,23 @@
+# Restricted raw crash datasets (NEVER commit to public GitHub)
+data/raw/
+*冻结主数据集*.csv
+*冻结主数据集*.parquet
+*人工盲审仲裁*.xlsx
+*联合盲标最终仲裁表*.xlsx
+*人工金标准与模型提取对表*.xlsx
+*.parquet
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
